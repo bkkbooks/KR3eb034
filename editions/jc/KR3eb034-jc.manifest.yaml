@@ -34,7 +34,7 @@ assets:
   - {seq: 3, role: markers, filename: assets/KR3eb034_003-jc.markers.yaml, hash: 'sha256:e1f40315b6be74ca73fdff66ce39bd14a2387502571efa8c3b3c379e3610831f'}
   - {seq: 4, role: markers, filename: assets/KR3eb034_004-jc.markers.yaml, hash: 'sha256:8a058bdd768bb323bd82b11bafa6cd6321536ab94ab67d0df216899a0b7d0ab3'}
   - {seq: 5, role: markers, filename: assets/KR3eb034_005-jc.markers.yaml, hash: 'sha256:484d573367adc2df3e6592463419e2e1e844f218cbee5cac523c551226693121'}
-  - {seq: 6, role: markers, filename: assets/KR3eb034_006-jc.markers.yaml, hash: 'sha256:364b5eaa79ea620e9bb8ec909fc4e4cca290f4d291eac081d116e3c758557f8c'}
+  - {seq: 6, role: markers, filename: assets/KR3eb034_006-jc.markers.yaml, hash: 'sha256:cda0bf787b37f586b6d99fb91c2591210e90d7c60de926a68cbf4a224a6bb0da'}
   - {seq: 7, role: markers, filename: assets/KR3eb034_007-jc.markers.yaml, hash: 'sha256:ddf368ea3e1365076d84941f8e8dc1cd1cc15c4da038e02f21fe017d43e21c82'}
   - {seq: 8, role: markers, filename: assets/KR3eb034_008-jc.markers.yaml, hash: 'sha256:4a08a78d5892d2554b6bb0c3801649d7339d141de107ef410c73b1eac3dc160f'}
   - {seq: 9, role: markers, filename: assets/KR3eb034_009-jc.markers.yaml, hash: 'sha256:a10e80aa5ce1bfe3a411c04ba15eba83583ff11f180d9aedecfe85390e9e4e60'}
@@ -1369,4 +1369,4 @@ table_of_contents:
   label: 附辨舌苔
   type: section
   level: 3
-hash: sha256:82a3caada37a361cf8c6ca4b725b21f47633b00f31a6e080556ba88d542b4eb2
+hash: sha256:e036a3ecfe34a6bc3f0f8259b716149e6fee5647fdcae6941ca168c82341a676
