@@ -17,7 +17,7 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eb034_000.yaml, hash: 'sha256:15394bee39f6158d8ad3d793c9304a730a86d578af07a29ac7bf0f806e7518ab'}
+  - {seq: 0, filename: KR3eb034_000.yaml, hash: 'sha256:48d2d861fbddc781391f6ca6044626addf2d59c429291a7f5d65459b03445250'}
   - {seq: 1, filename: KR3eb034_001.yaml, hash: 'sha256:0c96a6cfd7c332ae45219ab95782d4d5c3a4211eeafa457118907dd2f0907a22'}
   - {seq: 2, filename: KR3eb034_002.yaml, hash: 'sha256:b9a59bd60bc69021e888d223cc55a38424176e2440efd4dd6b61fc542d9fbfc0'}
   - {seq: 3, filename: KR3eb034_003.yaml, hash: 'sha256:178e38bfa537030a60548beb109ceb632c3be2542f63dc5189be46daf8731823'}
@@ -28,7 +28,7 @@ assets:
   - {seq: 8, filename: KR3eb034_008.yaml, hash: 'sha256:7482b067e4fc25ba7bc4abae6ea642de1f1cbc9a02b8b8bd78084cb4ba8cf68c'}
   - {seq: 9, filename: KR3eb034_009.yaml, hash: 'sha256:0bfe53f6c722c58a11200e5b13ba7167cc563b96916569e104b5f76fc587001a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eb034_000.markers.yaml, hash: 'sha256:047443f3ba1245c8ac544d9a9b393e613a277ff03511ab3b0ee0c66d61b6efc2'}
+  - {seq: 0, role: markers, filename: assets/KR3eb034_000.markers.yaml, hash: 'sha256:189caf1e77c07a33b32cdbafcae4935bb03e8046df25b41b14eb1efea2c860e4'}
   - {seq: 1, role: markers, filename: assets/KR3eb034_001.markers.yaml, hash: 'sha256:39fa775edc682a67fa4126606b114539ca782e807a3c16d53d9869a3a269a32c'}
   - {seq: 2, role: markers, filename: assets/KR3eb034_002.markers.yaml, hash: 'sha256:b75f71cad57e5358e1c80351ee08aa25d429b32d1f0f3a07569ae3b50f896581'}
   - {seq: 3, role: markers, filename: assets/KR3eb034_003.markers.yaml, hash: 'sha256:b0d2700f1d1eb0aea03946d2b52f9ef0ba51c56591b250b527ec6d7fb361f588'}
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eb034_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 417
   label: 序
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eb034_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 417
     - 747
   label: 自序
@@ -1369,7 +1369,7 @@ table_of_contents:
   label: 附辨舌苔
   type: section
   level: 3
-hash: sha256:146e0a39bdf22a223ed2a5f7a2189f7c7437224883e366ce65b0ac3953c98113
+hash: sha256:82f6c3956c8ef6eb39bfeab4503bbe66021f9b59de248fcb310e427f0374e71f
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

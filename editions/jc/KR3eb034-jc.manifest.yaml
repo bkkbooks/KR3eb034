@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3eb034_000-jc.yaml, hash: 'sha256:d47010c94c4a6dee606eb9130e47453d2befbf11537b1beee77c9cc6af945e8d'}
+  - {seq: 0, filename: KR3eb034_000-jc.yaml, hash: 'sha256:8deb06bc2b96b27f2a0aa3914a040b1200456e3000c939b44680f4c68c6b37cb'}
   - {seq: 1, filename: KR3eb034_001-jc.yaml, hash: 'sha256:b6002970d8fded3b2a858708f2e6a41d5bd50fe32d1793d5f2218e666a4dcc74'}
   - {seq: 2, filename: KR3eb034_002-jc.yaml, hash: 'sha256:bffba26da6285423ef89400c7dd835728e535cd4000f4b23d6a17710430d731b'}
   - {seq: 3, filename: KR3eb034_003-jc.yaml, hash: 'sha256:90575a8657ec422e29c7b1fa9671c27851712971b7bc0db8a5ec7edd19263aed'}
@@ -28,7 +28,7 @@ assets:
   - {seq: 8, filename: KR3eb034_008-jc.yaml, hash: 'sha256:e0cf729db7245892416a2bb5feb4984f9429b87d207479dbcd0a0aa7022fdb6a'}
   - {seq: 9, filename: KR3eb034_009-jc.yaml, hash: 'sha256:11ce15eea8322f4a3abe210ac4ba76661fa56df094106cda78491ef6c7187db3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eb034_000-jc.markers.yaml, hash: 'sha256:43f1965f547b3d713160044fa1ce4233196cfbddff12d44855f9240699c81560'}
+  - {seq: 0, role: markers, filename: assets/KR3eb034_000-jc.markers.yaml, hash: 'sha256:981156780143d10c54ad3bd08f4d4a5ed84f9de3822c03fba73075084095ce27'}
   - {seq: 1, role: markers, filename: assets/KR3eb034_001-jc.markers.yaml, hash: 'sha256:bbf13902739b5a00fb164d7a8b10e1b795d787304b888061f15cb9c7c7fbeeb1'}
   - {seq: 2, role: markers, filename: assets/KR3eb034_002-jc.markers.yaml, hash: 'sha256:bfac272abe79ad5e17a3c6339bdae90e3963da068c58eab6855f68a09de1377a'}
   - {seq: 3, role: markers, filename: assets/KR3eb034_003-jc.markers.yaml, hash: 'sha256:e1f40315b6be74ca73fdff66ce39bd14a2387502571efa8c3b3c379e3610831f'}
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eb034_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 417
   label: 序
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eb034_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 417
     - 747
   label: 自序
@@ -1369,4 +1369,4 @@ table_of_contents:
   label: 附辨舌苔
   type: section
   level: 3
-hash: sha256:e036a3ecfe34a6bc3f0f8259b716149e6fee5647fdcae6941ca168c82341a676
+hash: sha256:67815eaa66518031435f0ecd20a91e471c1cb909b4fd3d68dc4a8fa3ec1d9ca3
